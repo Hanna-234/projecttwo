@@ -1,0 +1,70 @@
+
+
+@keyframes fadeInDown {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Card uniform styling */
+.card {
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: 100%;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.15);
+}
+
+/* Uniform Image Size */
+.card-img-top {
+    height: 200px !important;   /* set equal height */
+    object-fit: cover;          /* crop perfectly */
+    border-bottom: 1px solid #eee;
+}
+
+/* Card Body Text */
+.card-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #0d6efd;
+}
+
+.card-text {
+    font-size: 15px;
+    color: #555;
+    height: 70px;               /* equal text height */
+}
+
+/* Button style */
+.card .btn {
+    border-radius: 25px;
+    padding: 8px 20px;
+    font-weight: 600;
+    transition: 0.3s ease-in-out;
+}
+
+.card .btn:hover {
+    background-color: #0b5ed7;
+    transform: scale(1.05);
+}
+
+
+/* Make all cards stretch equally */
+.card.h-100 {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Responsive improvements */
+@media (max-width: 768px) {
+    .card-img-top {
+        height: 180px !important;
+    }
+
+    .card-text {
+        height: auto;
+    }
+}

@@ -1,0 +1,11 @@
+
+  .footer {
+    background: #b7031b;
+    padding: 20px 0;
+    text-align: center;
+    font-family: Arial, sans-serif;
+  }
+  .footer .container {
+    max-width: 2500px;
+    margin: 0 auto;
+  }
